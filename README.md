@@ -1,5 +1,7 @@
 # agent-roi — калькулятор эффекта агентной автоматизации
 
+[![CI](https://github.com/Balanov/agent-roi/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/agent-roi/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/Balanov/agent-roi?style=flat-square&label=stars)](https://github.com/Balanov/agent-roi)
+
 Открытый калькулятор: подставьте компанию или свои цифры — получите экономию на процессе
 и потенциал агентного канала в рублях. Формула раскрыта, каждый коэффициент привязан
 к публичному источнику.
@@ -63,3 +65,10 @@ python tests/test_formula.py
   реально может прочитать с витрины. Числа в калькуляторе (p2, доступность агентного канала)
   опираются на это измерение.
 - [balanov.pro](https://balanov.pro/) — продуктовый портфель.
+
+## Related projects
+
+- [shim](https://github.com/Balanov/shim) — a local-first harness for any model, MCP servers and Agent Skills.
+- [verdict](https://github.com/Balanov/verdict) — a local semantic verifier for agent tool calls.
+- [priemka](https://github.com/Balanov/priemka) — acceptance gates for AI systems before production.
+- [held](https://github.com/Balanov/held) — held-out measurement for claimed AI and robot improvements.
