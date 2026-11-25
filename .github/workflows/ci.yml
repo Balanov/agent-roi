@@ -48,7 +48,7 @@ jobs:
               assert m, f"в test_formula.py нет {name}"
               return float(m.group(1).replace("_", ""))
 
-          for name in ("Q", "FIXED_MONTH", "PRODUCTIVE_HOURS"):
+          for name in ("PILOT_LOW", "PILOT_HIGH"):
               a, b = js_const(name), py_const(name)
               assert a == b, f"{name}: движок {a} != эталон {b}"
               print(f"{name} = {a} — совпадает")
