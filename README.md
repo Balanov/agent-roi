@@ -72,3 +72,9 @@ python tests/test_formula.py
 - [verdict](https://github.com/Balanov/verdict) — a local semantic verifier for agent tool calls.
 - [priemka](https://github.com/Balanov/priemka) — acceptance gates for AI systems before production.
 - [held](https://github.com/Balanov/held) — held-out measurement for claimed AI and robot improvements.
+
+## Related
+
+- [pact](https://github.com/Balanov/pact) — a tiny contract for agent-initiated payments: quote, consent, commit, receipt, chained by digests.
+- [attest](https://github.com/Balanov/attest) — offline verifier for PACT trails: one static Go binary, standard library only.
+
