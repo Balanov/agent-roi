@@ -1,5 +1,17 @@
 # agent-roi — калькулятор эффекта агентной автоматизации
 
+**The problem.** Agentic automation is sold with numbers nobody can check, and the coefficient behind them is usually invented.
+
+**What you get.**
+
+- The formula is disclosed - you can read it and disagree with it.
+- Every coefficient is pinned to a public source.
+- 16 companies with figures that were verified, not estimated.
+- Unit-tested in CI, so a wrong number fails the build.
+- An open calculator - no account, no tracking.
+- MIT.
+
+
 [![CI](https://github.com/Balanov/agent-roi/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/agent-roi/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/Balanov/agent-roi?style=flat-square&label=stars)](https://github.com/Balanov/agent-roi)
 
 Открытый калькулятор: подставьте компанию или свои цифры — получите экономию на процессе
