@@ -1,8 +1,22 @@
 # agent-roi — калькулятор эффекта агентной автоматизации
 
-[![One assumption. Twice the risk.](docs/readme/field-note.svg)](https://github.com/Balanov/agent-roi/blob/6dacd6d33de03f3482a3343f6647df97b65a2fa9/docs/calc.js)
+<a href="https://raw.githubusercontent.com/Balanov/agent-roi/main/docs/readme/field-note.svg?inline=1"><img width="100%" src="https://raw.githubusercontent.com/Balanov/agent-roi/main/docs/readme/field-note.svg?inline=1" alt="One assumption. Twice the risk."></a>
 
-**[Check the demand model](https://github.com/Balanov/agent-roi/blob/6dacd6d33de03f3482a3343f6647df97b65a2fa9/docs/calc.js)** · Hypothetical annual turnover: RUB 600M. With 25% of items out of reach, a shift from 0.5% to 1% in agent demand share doubles modeled exposure. These are not measured losses.
+<details>
+<summary><strong>See both scenarios and the assumptions behind them</strong></summary>
+
+Hypothetical retailer: RUB 600M in annual turnover, 25% of items unreachable, RUB 1.5M pilot.
+
+| Agent demand share | Annual demand | Demand at risk | Simple payback |
+|---|---:|---:|---:|
+| 0.5% | RUB 3M | RUB 750k | 24 months |
+| 1% | RUB 6M | RUB 1.5M | 12 months |
+
+This is the demand model in `docs/calc.js`, not a measurement of savings. Payback assumes full recovery without margins or ongoing costs.
+
+**[Check the demand model](https://github.com/Balanov/agent-roi/blob/6dacd6d33de03f3482a3343f6647df97b65a2fa9/docs/calc.js)**
+
+</details>
 
 **The problem.** Agentic automation is sold with numbers nobody can check, and the coefficient behind them is usually invented.
 
