@@ -1,5 +1,9 @@
 # agent-roi — калькулятор эффекта агентной автоматизации
 
+[![One assumption. Twice the risk.](docs/readme/field-note.svg)](https://github.com/Balanov/agent-roi/blob/6dacd6d33de03f3482a3343f6647df97b65a2fa9/docs/calc.js)
+
+**[Check the demand model](https://github.com/Balanov/agent-roi/blob/6dacd6d33de03f3482a3343f6647df97b65a2fa9/docs/calc.js)** · Hypothetical annual turnover: RUB 600M. With 25% of items out of reach, a shift from 0.5% to 1% in agent demand share doubles modeled exposure. These are not measured losses.
+
 **The problem.** Agentic automation is sold with numbers nobody can check, and the coefficient behind them is usually invented.
 
 **What you get.**
